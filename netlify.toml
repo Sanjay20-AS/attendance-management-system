@@ -1,0 +1,14 @@
+[build]
+  command = "python -m pip install -r requirements.txt && python setup_db.py"
+  publish = "templates"
+
+[build.environment]
+  PYTHONPATH = "src"
+
+[context.production.environment]
+  DATABASE_URL = "mysql+pymysql://root:2006@localhost/attendance_db"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

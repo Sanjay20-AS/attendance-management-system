@@ -1,0 +1,24 @@
+attendance-system/
+├── src/
+│   ├── components/
+│   │   ├── Camera/
+│   │   │   ├── CameraFeed.jsx
+│   │   │   └── FaceDetection.jsx
+│   │   ├── Layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   └── Sidebar.jsx
+│   │   ├── Attendance/
+│   │   │   ├── AttendanceTable.jsx
+│   │   │   └── AttendanceFilter.jsx
+│   │   └── Users/
+│   │       ├── UserTable.jsx
+│   │       └── UserForm.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Admin.jsx
+│   │   ├── User.jsx
+│   │   └── Login.jsx
+│   ├── services/
+│   │   ├── api.js
+│   │   └── auth.js
+│   └── App.jsx
